@@ -1,8 +1,8 @@
-# Agentic Product Playbook
+# AI Product Manager Playbook
 
 **The AI product manager's playbook, from strategy to sunset, with extra depth on shipping AI agents that hold up in production.** Templates, a fully worked example, and interactive diagrams. Written for product managers, product leaders, and the engineers who build with them. Works for any AI product at any company: consumer, B2B SaaS, marketplace, or developer platform.
 
-### [→ Take the 3-minute Agent Readiness Scorecard](https://vishalhabib99.github.io/agentic-product-playbook/)
+### [→ Take the 3-minute Agent Readiness Scorecard](https://vishalhabib99.github.io/ai-product-manager-playbook/)
 
 15 questions. You get a readiness score, your weakest area, and the specific failure mode it leaves you open to. Nothing you enter leaves your browser.
 
@@ -42,19 +42,19 @@ None of these show up in a demo. All of them show up in week two. **[Read all se
 
 ## See it: the AI PM playbook, strategy to sunset
 
-### [→ Open the AI PM playbook](https://vishalhabib99.github.io/agentic-product-playbook/ai-pm-playbook/)
+### [→ Open the AI PM playbook](https://vishalhabib99.github.io/ai-product-manager-playbook/ai-pm-playbook/)
 
 The full product development lifecycle for any AI product, as one sequence diagram across eight roles: strategy, vision, discovery, roadmap, define, build, trust review, launch, and operate. Each phase ends with a gate. Includes the metrics stack (North Star Metric (NSM), input metrics, KPIs, AI quality, guardrails) with examples for consumer, B2B SaaS, marketplace and developer products, customer research methods by phase, and the pitfall to avoid at each step.
 
 ## See it: how GenAI and agentic requests flow
 
-### [→ Open the interactive request-flow diagrams](https://vishalhabib99.github.io/agentic-product-playbook/request-flow/)
+### [→ Open the interactive request-flow diagrams](https://vishalhabib99.github.io/ai-product-manager-playbook/request-flow/)
 
 Nine production patterns as clickable sequence diagrams, from user input to output: assistant → RAG → tool agent, multi-agent team, coding agent, computer-use agent, deep research, real-time voice, image generation, background agent, and document AI. Every step shows what it does, what it protects against, and what happens when it fails. Includes a RAG explorer (vector, hybrid + rerank, GraphRAG, agentic, SQL) and a pattern map. Reviewed regularly as the field moves; see "What changed" at the bottom of the page.
 
 ## See it: Agentic AI – AI Agents Fix Factory, in production
 
-### [→ Read the case study](https://vishalhabib99.github.io/agentic-product-playbook/fix-factory/)
+### [→ Read the case study](https://vishalhabib99.github.io/ai-product-manager-playbook/fix-factory/)
 
 How agents find, reproduce and patch real bugs in open-source repos while a human approves everything that leaves the machine: 143 merged PRs across 128 outside repos. Covers the 8-stage pipeline, the human checkpoints, the kill rule the agent had to pass before it shipped, and the failure modes that became rules.
 
@@ -71,7 +71,7 @@ Everything here is general practice. Nothing is internal to any employer.
 
 ## Contributing
 
-Seen a failure mode that isn't on the list, or a template that's missing a question? [Open an issue](https://github.com/vishalhabib99/agentic-product-playbook/issues/new/choose) with what happened (anonymized) and how you caught it, or should have. Good additions get credited. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Seen a failure mode that isn't on the list, or a template that's missing a question? [Open an issue](https://github.com/vishalhabib99/ai-product-manager-playbook/issues/new/choose) with what happened (anonymized) and how you caught it, or should have. Good additions get credited. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

@@ -64,4 +64,4 @@ The model gets upgraded, a prompt gets tweaked, a downstream API changes a field
 
 ---
 
-**How ready is your agent?** Take the [3-minute Agent Readiness Scorecard](https://vishalhabib99.github.io/agentic-product-playbook/). It maps your weakest area back to the failure modes above.
+**How ready is your agent?** Take the [3-minute Agent Readiness Scorecard](https://vishalhabib99.github.io/ai-product-manager-playbook/). It maps your weakest area back to the failure modes above.

@@ -2,7 +2,7 @@
 
 **Phase: Launch.** Go through it in the launch review. Every **"no"** needs an owner and a date, or a written reason why it's acceptable.
 
-The same questions make up the interactive [Agent Readiness Scorecard](https://vishalhabib99.github.io/agentic-product-playbook/).
+The same questions make up the interactive [Agent Readiness Scorecard](https://vishalhabib99.github.io/ai-product-manager-playbook/).
 
 ---
 
