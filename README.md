@@ -65,7 +65,7 @@ How agents find, reproduce and patch real bugs in open-source repos while a huma
 
 ## Who wrote this
 
-[Vishal Habib](https://www.linkedin.com/in/vishal-habib/), Lead Product Manager building an agentic AI digital advisor at Vanguard. Previously launched one of the first autonomous enterprise agentic AI platforms in US telecom at T-Mobile (75% adoption, 80% CSAT). Stanford GSB.
+[Vishal Habib](https://www.linkedin.com/in/vishal-habib/), Lead Product Manager building an agentic AI digital advisor at Vanguard. Previously launched T-Mobile's first enterprise agentic AI platform (75% adoption, 80% CSAT). Stanford GSB.
 
 Everything here is general practice. Nothing is internal to any employer.
 
