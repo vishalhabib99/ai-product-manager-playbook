@@ -56,7 +56,7 @@ Nine production patterns as clickable sequence diagrams, from user input to outp
 
 ### [→ Read the case study](https://vishalhabib99.github.io/ai-product-manager-playbook/fix-factory/)
 
-How agents find, reproduce and patch real bugs in open-source repos while a human approves everything that leaves the machine: 155 merged PRs across 139 outside repos. Covers the 8-stage pipeline, the human checkpoints, the kill rule the agent had to pass before it shipped, and the failure modes that became rules.
+How agents find, reproduce and patch real bugs in open-source repos while a human approves everything that leaves the machine: 157 merged PRs across 141 outside repos. Covers the 8-stage pipeline, the human checkpoints, the kill rule the agent had to pass before it shipped, and the failure modes that became rules.
 
 ## Go further
 
